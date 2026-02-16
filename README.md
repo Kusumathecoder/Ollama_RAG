@@ -30,5 +30,3 @@ The system retrieves relevant information from local documents and generates ans
 
 ---
 
-## 📁 Project Structure
-
